@@ -1,0 +1,23 @@
+{
+  "bar.idle": "Notificações",
+  "bar.silenced": "Notificações silenciadas",
+  "bar.silencedUnread": { "one": "Silenciado · %1 nova", "other": "Silenciado · %1 novas" },
+  "bar.unread": { "one": "%1 notificação nova", "other": "%1 notificações novas" },
+  "panel.search.tooltip": "Pesquisar nestas notificações  ( / )",
+  "panel.search.placeholder": "Pesquisar",
+  "panel.dnd.allow": "Permitir notificações",
+  "panel.dnd.silence": "Silenciar notificações",
+  "panel.dnd.allow.ask": "Permitir notificações?",
+  "panel.dnd.silence.ask": "Silenciar notificações?",
+  "panel.clear": "Limpar tudo",
+  "panel.clear.tooltip": "Esvaziar o painel",
+  "panel.loading": "Lendo o arquivo…",
+  "panel.noMatches": "Nada corresponde a “%1”",
+  "panel.empty": "Tudo em dia",
+  "day.today": "Hoje",
+  "day.yesterday": "Ontem",
+  "day.thisYearFormat": "d 'de' MMMM",
+  "day.otherYearFormat": "d 'de' MMMM 'de' yyyy",
+  "row.now": "agora",
+  "row.minutesAgo": { "one": "há %1 min", "other": "há %1 min" }
+}
