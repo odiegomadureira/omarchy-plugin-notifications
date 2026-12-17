@@ -9,7 +9,7 @@ A personal variant of [Notification Center](https://github.com/jankeesvw/omarchy
 - **Whole card on screen.** No border or corners hanging off the monitor, and the same gap from the screen edge as the stock popups (`Style.gapsOut`).
 - Different plugin id (`odiegomadureira.notifications`), so it does not clash with the original. Use one or the other: both would keep the same archive and the same service role.
 
-The text below is the original README, with the ids and the install URL changed.
+The text below is the original README, with the ids, the install URL and the screenshots changed. Where it describes a panel running the full height of the screen or sliding in from the right, that is the original; this variant does neither.
 
 ---
 
@@ -19,10 +19,12 @@ An [Omarchy](https://omarchy.org) bar widget that keeps the notifications you we
 
 Omarchy shows a notification once. This answers the question that comes ten minutes later, in the middle of something else: *what did that say?*
 
-<img src="screenshots/add-your-own-widgets.webp" alt="Clocks, share prices and the newest downloads come in beside the notifications, one after the other, and a pointer goes over the clocks" width="820">
+<img src="screenshots/panel.png" alt="The panel open under the bell: compact, as tall as its notifications, with a stack of two messages from the same app" width="486">
+
+<sub>Screenshot with the system language set to Brazilian Portuguese ("Limpar tudo" = "Clear all").</sub>
 
 > [!NOTE]
-> ### New in 2.0
+> ### New in 2.0 (original project)
 >
 > - A panel down the side of the screen, in frosted glass with the corners of your theme.
 > - Notifications from one app in a row lie in a stack, and come apart under the pointer or the arrow keys.
@@ -44,8 +46,6 @@ o.bind("SUPER + Delete", "Notification center", "omarchy-shell shell toggle odie
 
 ## Using it
 
-<img src="preview.png" alt="The notification center on the right of an Omarchy desktop: a frosted glass panel of cards, with a stack of four Slack messages opened by the arrow keys" width="820">
-
 | | |
 | --- | --- |
 | Up, Down | Move the selection. A stack opens as you come to it and closes behind you. |
@@ -60,10 +60,6 @@ o.bind("SUPER + Delete", "Notification center", "omarchy-shell shell toggle odie
 ### Stacks
 
 Notifications that arrive one after another from the same app lie on top of each other, newest up. Under the pointer the next two come out as strips, a title and a line of text each, and a click on one is a click on that notification. The arrow keys bring out all of them.
-
-| Closed | Under the pointer |
-| --- | --- |
-| <img src="screenshots/stack-closed.png" alt="Two closed stacks, from Slack and from Spotify" width="400"> | <img src="screenshots/stack-hover.png" alt="The Slack stack under the pointer, with two more messages readable below the first" width="400"> |
 
 Only an unbroken run on one day is stacked, so the list keeps the order things arrived in, each with its own time. A critical notification is never covered, and searching shows everything apart.
 
@@ -91,13 +87,9 @@ hl.config({
 
 While blur is off, or with `Background` set to `Solid`, the panel has your theme's plain colour. It follows the theme either way, light ones included.
 
-<img src="screenshots/light.png" alt="The same panel on Catppuccin Latte" width="620">
-
 ## Widgets
 
 Beside the notifications there can be a column of widgets, as wide as the list: clocks, a few share prices, what you downloaded last, or anything you write yourself. The panel grows to the left for it and the notifications stay where they were.
-
-<img src="screenshots/widgets.png" alt="The panel twice as wide: world clocks, share prices and the newest downloads on the left, the notifications on the right" width="820">
 
 A widget is one QML file in `~/.config/omarchy/notification-center/widgets/`. There are none until you put one there, and without them the panel is as it always was. The plugin comes with three to start from:
 
@@ -201,3 +193,8 @@ Run `node --test` from the plugin directory for the JavaScript unit tests and th
 ## Licence
 
 MIT.
+
+
+## Credits and license
+
+This is a derivative of [jankeesvw/omarchy-notification-center](https://github.com/jankeesvw/omarchy-notification-center) (version 2.1.1) by Jankees van Woezik, released under the MIT license. The license and the original copyright notice are kept in [LICENSE](LICENSE); the changes are by Diego Madureira and are released under the same license.
