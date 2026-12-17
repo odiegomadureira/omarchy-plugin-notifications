@@ -4,6 +4,7 @@ A personal variant of [Notification Center](https://github.com/jankeesvw/omarchy
 
 **What is different here**
 
+- **Opens under the bell.** Anchored to the bell like the other bar popups, so it works from the middle of the bar too, instead of being pinned to the right edge of the screen.
 - **No slide-in.** The panel opens like the other bar popups (Wi-Fi, Bluetooth, volume) with the shell's own fade, instead of running in from the right edge of the screen.
 - **Not full height.** The card is as tall as its notifications (empty state is compact), capped at 70% of the screen height; past that the list scrolls.
 - **Whole card on screen.** No border or corners hanging off the monitor, and the same gap from the screen edge as the stock popups (`Style.gapsOut`).
@@ -144,7 +145,7 @@ A widget is code, and it runs inside the shell with everything you can do yourse
 | Background | Frosted glass | Or `Solid`. See above. |
 | Open at the edge of the screen | off | Hold the pointer against the right edge for a second and the panel slides out; move off it and it slides back. It takes the keyboard while it is out, as it does from the bell. It does nothing over a fullscreen window, or with the bar on the right. |
 
-Leave the bell at the far right of the bar: the panel is pinned to the right edge of the screen, so a bell in the middle is a bell whose panel opens somewhere else.
+The panel opens under the bell, wherever you put it on the bar (it is kept inside the screen if it would not fit).
 
 ## How it works
 

@@ -981,7 +981,7 @@ Panel {
     // fixed home: a notification center that opened in a different place
     // depending on how many widgets were to its left would be a notification
     // center you have to look for.
-    anchorItem: rightAnchor
+    anchorItem: button   // Local change (Diego): abre embaixo do sino, como os outros popups
     bar: root.bar
     owner: root
     open: root.opened
